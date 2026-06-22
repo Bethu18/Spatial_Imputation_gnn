@@ -11,5 +11,5 @@ git clone https://github.com/DeKUT-DSAIL/technical-sessions.git
 cd technical-sessions
 ```
 
-NB
+NB:
 Before running update the data paths to where the data is actually stored on your machine.
