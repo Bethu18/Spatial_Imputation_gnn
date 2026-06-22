@@ -6,6 +6,7 @@ This technical session focuses on applying Graph Neural Networks (GNNs) to hydro
 
 To clone this repository to your local machine, use:
 git clone https://github.com/DeKUT-DSAIL/technical-sessions.git
+
 cd technical-sessions
 
 NB
